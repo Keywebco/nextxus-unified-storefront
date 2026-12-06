@@ -6,7 +6,7 @@ This is a static site. The full catalog lives in `products.json`; the pages rend
 
 ## Live
 
-https://keywebco.github.io/nextxus-unified-storefront/
+https://next-xus.net/nextxus-unified-storefront/
 
 ## Pages
 
@@ -32,4 +32,4 @@ Static HTML + one JSON catalog. To add a product, add it to `products.json` foll
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
