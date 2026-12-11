@@ -26,6 +26,10 @@ https://next-xus.net/nextxus-unified-storefront/
 - **API & developer tools** — Cognitive API Key, EchoCore Sync License ($25–$50)
 - **Merchandise** — tees, mugs, prints, stickers
 
+## Buy pop-up
+
+Gumroad links open in Gumroad's own pop-up window on the page (free). It comes from one script tag, `https://gumroad.com/js/gumroad.js`, in the head of each page that has a Gumroad link. Without JavaScript the same links open Gumroad in a new tab. A new page with a Gumroad link needs that one tag.
+
 ## For builders
 
 Static HTML + one JSON catalog. To add a product, add it to `products.json` following the existing item shape (`id`, `name`, `price_usd`, `description`, `delivery`, `buy_url`). No build step.
